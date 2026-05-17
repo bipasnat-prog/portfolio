@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bipasna Tuladhar | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#fdf6ec,#f5e6d3);
+color:#4b2e2e;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(255,255,255,0.4);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+nav h2{
+color:#6b3e2e;
+font-size:28px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#4b2e2e;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#8b5e3c;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:0 10%;
+text-align:center;
+}
+
+.hero-container{
+max-width:900px;
+}
+
+.hero-text h1{
+font-size:70px;
+color:#6b3e2e;
+line-height:1.1;
+}
+
+.hero-text h3{
+margin-top:20px;
+font-size:30px;
+color:#8b5e3c;
+}
+
+.hero-text p{
+margin-top:20px;
+font-size:18px;
+line-height:1.8;
+}
+
+.hero-buttons{
+margin-top:35px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:14px 28px;
+border-radius:12px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.primary-btn{
+background:linear-gradient(90deg,#c8a27c,#8b5e3c);
+color:white;
+}
+
+.secondary-btn{
+border:2px solid #8b5e3c;
+color:#8b5e3c;
+background:#fffaf3;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+/* SECTION */
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+color:#6b3e2e;
+}
+
+/* ABOUT */
+
+.about{
+background:rgba(255,255,255,0.7);
+padding:45px;
+border-radius:25px;
+backdrop-filter:blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.about p{
+font-size:18px;
+line-height:1.9;
+text-align:center;
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.skill-card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+font-weight:600;
+font-size:18px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-8px);
+background:linear-gradient(135deg,#e6ccb2,#c8a27c);
+color:white;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+font-size:18px;
+}
+
+.contact-links{
+margin-top:35px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+background:#6b3e2e;
+color:white;
+margin-top:60px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero-text h1{
+font-size:50px;
+}
+
+.hero-text h3{
+font-size:24px;
+}
+
+nav{
+padding:20px 5%;
+}
+
+section{
+padding:100px 5%;
+}
+
+nav ul{
+gap:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<h2>Bipasna</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div class="hero-container">
+
+<div class="hero-text">
+
+<h1>Bipasna <br> Tuladhar</h1>
+
+<h3>Computer Science Student</h3>
+
+<p>
+Currently studying at PU in Second Semester with strong passion
+for programming, problem solving, and web development.
+Focused on learning C++, Java, DSA, and building logical thinking skills.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#skills" class="btn primary-btn">View Skills</a>
+<a href="#contact" class="btn secondary-btn">Get In Touch</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+
+<p>
+Hello! I'm <b>Bipasna Tuladhar</b>, a dedicated Computer Science student currently studying in PU Second Semester.
+
+I am passionate about programming, problem solving, and learning new technologies.
+My focus areas include C++, Java, Data Structures & Algorithms, and web development.
+
+I believe in discipline, consistency, and continuous improvement.
+My goal is to build a strong career in the tech industry through hard work and learning.
+</p>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card">C++</div>
+<div class="skill-card">Java</div>
+<div class="skill-card">DSA</div>
+<div class="skill-card">HTML</div>
+<div class="skill-card">CSS</div>
+<div class="skill-card">JavaScript</div>
+<div class="skill-card">Git & GitHub</div>
+<div class="skill-card">Problem Solving</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">Get In Touch</h2>
+
+<div class="contact">
+
+<p>
+Feel free to contact me for internships, collaboration, or networking opportunities.
+</p>
+
+<div class="contact-links">
+
+<a href="tel:9842258223" class="btn primary-btn">
+📞 9842258223
+</a>
+
+<a href="mailto:bipasnat@gmail.com" class="btn primary-btn">
+✉ bipasnat@gmail.com
+</a>
+
+<a href="https://github.com/" class="btn primary-btn">
+GitHub
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<p>© 2026 Bipasna Tuladhar | Portfolio</p>
+</footer>
+
+</body>
+</html>
